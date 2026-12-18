@@ -3,7 +3,8 @@
 Writes one reusable fill-in formula plus one filled example to
 /output/entry.txt (under the 40-word cap).
 Mechanism: an aggregated review-mention receipt -- public reviews
-already name the pain repeatedly, so the count is believable.
+already name the pain repeatedly, so the count is believable where
+an invented internal metric would not be.
 """
 
 import os
